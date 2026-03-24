@@ -12,6 +12,11 @@ connectDB();
 app.use(cors());
 app.use(express.json());
 
+// Routes
+app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/categories', require('./routes/categoryRoutes'));
+// we'll add more routes as we build them
+
 // Test Route
 app.get('/', (req, res) => {
   res.send('Garden Nursery API is running...');
