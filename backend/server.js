@@ -15,9 +15,13 @@ app.use(express.json());
 // Routes
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/categories', require('./routes/categoryRoutes'));
-// we'll add more routes as we build them
+app.use('/api/plants', require('./routes/plantRoutes'));
+app.use('/api/suppliers', require('./routes/supplierRoutes'));
+app.use('/api/orders', require('./routes/orderRoutes'));
+app.use('/api/invoices', require('./routes/invoiceRoutes'));
+app.use('/api/care', require('./routes/careRoutes'));
 
-// Test Route
+// Base Route
 app.get('/', (req, res) => {
   res.send('Garden Nursery API is running...');
 });
